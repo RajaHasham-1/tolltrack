@@ -1,0 +1,4 @@
+# Copy to config/tolltrack.properties for local URL/user overrides.
+# Keep this example and the local properties file free of passwords.
+db.url=jdbc:mysql://localhost:3306/tolltrack?serverTimezone=UTC
+db.username=root

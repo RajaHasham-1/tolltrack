@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" styleClass="app-shell">
+ <left><VBox fx:id="navigation" prefWidth="230" spacing="10" styleClass="sidebar"><Label text="TOLLTRACK" styleClass="brand-mark"/><Label text="PLAZA OPERATIONS" styleClass="micro-light"/><Separator styleClass="sidebar-separator"/></VBox></left>
+ <top><HBox alignment="CENTER_LEFT" spacing="16" styleClass="topbar"><VBox HBox.hgrow="ALWAYS" spacing="3"><Label fx:id="screenTitle" text="Workspace" styleClass="topbar-title"/><Label text="Toll collection management" styleClass="subheading"/></VBox><VBox alignment="CENTER_RIGHT" spacing="2"><Label fx:id="accountName" styleClass="account-name"/><Label fx:id="accountRole" styleClass="subheading"/></VBox><Button text="Account / password" onAction="#changePassword" styleClass="secondary-button"/><Button text="Log out" onAction="#logout" styleClass="secondary-button"/></HBox></top>
+ <center><VBox fx:id="screenContent" styleClass="content"/></center>
+</BorderPane>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<StackPane xmlns:fx="http://javafx.com/fxml/1" styleClass="login-background">
+ <HBox maxWidth="960" styleClass="login-card">
+  <VBox prefWidth="390" spacing="18" styleClass="login-brand"><Label text="TOLLTRACK" styleClass="brand-mark"/><Region VBox.vgrow="ALWAYS"/><Label text="Toll operations,\nclearly managed." styleClass="login-title" wrapText="true"/><Label text="A single-plaza collection and traffic record system." styleClass="muted-light" wrapText="true"/><Region VBox.vgrow="ALWAYS"/><Label text="MANUAL ENTRY · SECURE RECORDS" styleClass="micro-light"/></VBox>
+  <VBox alignment="CENTER_LEFT" spacing="12" styleClass="login-form"><Label text="Welcome back" styleClass="page-title"/><Label text="Sign in to continue to your workspace." styleClass="subheading"/>
+   <Label text="Username" styleClass="field-label"/><TextField fx:id="username" promptText="Your username"/>
+   <Label text="Password" styleClass="field-label"/><PasswordField fx:id="password" promptText="Your password" onAction="#login"/>
+   <Label text="Account role" styleClass="field-label"/><ComboBox fx:id="role" maxWidth="Infinity"/>
+   <HBox alignment="CENTER_LEFT" spacing="10"><Button fx:id="loginButton" text="Sign in" onAction="#login" styleClass="primary-button"/><ProgressIndicator fx:id="progress" prefWidth="24" prefHeight="24"/></HBox>
+   <Label fx:id="message" minHeight="38" wrapText="true" styleClass="status-message"/>
+   <HBox alignment="CENTER_RIGHT" spacing="6" styleClass="db-indicator"><Label text="●" styleClass="micro"/><Label fx:id="databaseStatus" text="Checking database…" styleClass="micro"/></HBox>
+  </VBox>
+ </HBox>
+</StackPane>

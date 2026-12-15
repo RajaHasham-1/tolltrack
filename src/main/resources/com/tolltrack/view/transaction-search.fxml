@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox spacing="16" xmlns:fx="http://javafx.com/fxml/1" styleClass="workflow-page">
+ <VBox spacing="5"><Label text="Transaction search" styleClass="page-title"/><Label text="Search toll records by registration, date range, and vehicle category." styleClass="subheading"/></VBox>
+ <VBox spacing="12" styleClass="content-card">
+  <GridPane hgap="12" vgap="8"><columnConstraints><ColumnConstraints percentWidth="32"/><ColumnConstraints percentWidth="22"/><ColumnConstraints percentWidth="22"/><ColumnConstraints percentWidth="24"/></columnConstraints>
+   <VBox spacing="6" GridPane.columnIndex="0"><Label text="Registration" styleClass="field-label"/><TextField fx:id="registration" promptText="Any registration"/></VBox>
+   <VBox spacing="6" GridPane.columnIndex="1"><Label text="Start date" styleClass="field-label"/><DatePicker fx:id="startDate" maxWidth="Infinity"/></VBox>
+   <VBox spacing="6" GridPane.columnIndex="2"><Label text="End date" styleClass="field-label"/><DatePicker fx:id="endDate" maxWidth="Infinity"/></VBox>
+   <VBox spacing="6" GridPane.columnIndex="3"><Label text="Category" styleClass="field-label"/><ComboBox fx:id="category" maxWidth="Infinity"/></VBox>
+  </GridPane>
+  <HBox alignment="CENTER_LEFT" spacing="10"><Button fx:id="searchButton" text="Search" onAction="#search" styleClass="primary-button"/><Button text="Clear" onAction="#clearFilters" styleClass="secondary-button"/><ProgressIndicator fx:id="progress" prefWidth="23" prefHeight="23"/><Label fx:id="message" wrapText="true" styleClass="subheading"/></HBox>
+ </VBox>
+ <TableView fx:id="results" VBox.vgrow="ALWAYS"><columns><TableColumn text="Transaction ID" prefWidth="205"/><TableColumn text="Registration" prefWidth="120"/><TableColumn text="Category" prefWidth="110"/><TableColumn text="Fee" prefWidth="85"/><TableColumn text="Timestamp" prefWidth="165"/><TableColumn text="Payment" prefWidth="85"/><TableColumn text="Operator / Collector" prefWidth="160"/></columns><placeholder><Label text="No transaction records found." styleClass="subheading"/></placeholder></TableView>
+</VBox>

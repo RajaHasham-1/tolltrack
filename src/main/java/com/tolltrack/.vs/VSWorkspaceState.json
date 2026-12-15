@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\app",
+    "\\config",
+    "\\controller",
+    "\\dao",
+    "\\model",
+    "\\service",
+    "\\util"
+  ],
+  "SelectedNode": "\\config\\AppConfig.java",
+  "PreviewInSolutionExplorer": false
+}

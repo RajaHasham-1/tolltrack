@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox spacing="16" xmlns:fx="http://javafx.com/fxml/1" styleClass="workflow-page">
+ <HBox alignment="CENTER_LEFT" spacing="12"><VBox HBox.hgrow="ALWAYS"><Label text="Executive dashboard" styleClass="page-title"/><Label text="Live totals for the local system date." styleClass="subheading"/></VBox><Button fx:id="refresh" text="Refresh" onAction="#load" styleClass="secondary-button"/></HBox>
+ <HBox spacing="14"><VBox styleClass="kpi-card"><Label text="TODAY'S REVENUE" styleClass="micro"/><Label fx:id="revenue" text="—" styleClass="kpi-value"/></VBox><VBox styleClass="kpi-card"><Label text="VEHICLES TODAY" styleClass="micro"/><Label fx:id="vehicles" text="—" styleClass="kpi-value"/></VBox><VBox styleClass="kpi-card"><Label text="ACTIVE OPERATORS" styleClass="micro"/><Label fx:id="operators" text="—" styleClass="kpi-value"/></VBox></HBox>
+ <HBox alignment="CENTER_LEFT" spacing="8"><ProgressIndicator fx:id="progress" prefWidth="22" prefHeight="22"/><Label fx:id="message" text="Loading…" styleClass="subheading"/></HBox>
+ <Label text="Recent transaction activity" styleClass="section-title"/><TableView fx:id="recent" VBox.vgrow="ALWAYS"><columns><TableColumn text="Time" prefWidth="110"/><TableColumn text="Registration" prefWidth="150"/><TableColumn text="Category" prefWidth="130"/><TableColumn text="Toll fee" prefWidth="110"/><TableColumn text="Operator" prefWidth="200"/></columns><placeholder><Label text="No recent transactions." styleClass="subheading"/></placeholder></TableView>
+</VBox>

@@ -1,0 +1,4 @@
+audit_id,actor_id,action,target_entity,details,occurred_at
+1,1,SYSTEM_BOOTSTRAP,users,Default admin account created on first run.,2026-12-15T15:09:46.999443100
+2,,LOGIN_FAILED,authentication,failure=INVALID_CREDENTIALS,2026-12-15T15:12:00.228694700
+3,1,LOGIN_SUCCEEDED,authentication,role=ADMIN,2026-12-15T15:12:16.918179300

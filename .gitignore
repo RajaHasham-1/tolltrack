@@ -1,0 +1,6 @@
+target/
+config/tolltrack.properties
+*.iml
+.classpath
+.project
+.settings/

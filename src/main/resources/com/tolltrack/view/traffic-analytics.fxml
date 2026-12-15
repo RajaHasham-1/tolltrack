@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.chart.*?><?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox spacing="12" xmlns:fx="http://javafx.com/fxml/1" styleClass="workflow-page">
+ <VBox spacing="4"><Label text="Traffic analytics" styleClass="page-title"/><Label text="Vehicle volume grouped by local hour of day." styleClass="subheading"/></VBox>
+ <HBox alignment="CENTER_LEFT" spacing="10" styleClass="content-card"><Label text="From" styleClass="field-label"/><DatePicker fx:id="startDate"/><Label text="Through" styleClass="field-label"/><DatePicker fx:id="endDate"/><Button fx:id="analyze" text="Analyze" onAction="#run" styleClass="primary-button"/><ProgressIndicator fx:id="progress" prefWidth="22" prefHeight="22"/><Button fx:id="exportCsv" text="Export CSV" onAction="#csv" styleClass="secondary-button"/><Button fx:id="exportPdf" text="Export PDF" onAction="#pdf" styleClass="secondary-button"/></HBox>
+ <Label fx:id="status" text="Choose dates and analyze." styleClass="subheading"/><Label fx:id="peak" styleClass="peak-highlight"/><Label fx:id="total" styleClass="section-title"/>
+ <BarChart fx:id="chart" VBox.vgrow="ALWAYS" animated="false" legendVisible="false"><xAxis><CategoryAxis label="Hour of day"/></xAxis><yAxis><NumberAxis label="Vehicles" forceZeroInRange="true"/></yAxis></BarChart>
+ <TableView fx:id="table" prefHeight="170"><columns><TableColumn fx:id="hourColumn" text="Hour" prefWidth="180"/><TableColumn fx:id="vehicleCountColumn" text="Vehicle count" prefWidth="180"/></columns><placeholder><Label text="Analyze a date range to view hourly counts."/></placeholder></TableView>
+</VBox>

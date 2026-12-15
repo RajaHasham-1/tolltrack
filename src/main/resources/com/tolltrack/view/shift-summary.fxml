@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<ScrollPane fitToWidth="true" xmlns:fx="http://javafx.com/fxml/1" styleClass="workflow-scroll">
+ <content><VBox spacing="18" styleClass="workflow-page">
+  <VBox spacing="5"><Label text="Shift summary" styleClass="page-title"/><Label text="Review this shift's database totals, count the physical cash, and close the shift." styleClass="subheading"/></VBox>
+  <VBox spacing="12" styleClass="content-card">
+   <GridPane hgap="18" vgap="12"><columnConstraints><ColumnConstraints percentWidth="50"/><ColumnConstraints percentWidth="50"/></columnConstraints>
+    <VBox spacing="4" GridPane.rowIndex="0" GridPane.columnIndex="0"><Label text="OPERATOR" styleClass="micro"/><Label fx:id="operatorName" styleClass="summary-value"/></VBox>
+    <VBox spacing="4" GridPane.rowIndex="0" GridPane.columnIndex="1"><Label text="SHIFT START" styleClass="micro"/><Label fx:id="shiftStart" text="Loading…" styleClass="summary-value"/></VBox>
+    <VBox spacing="4" GridPane.rowIndex="1" GridPane.columnIndex="0"><Label text="SHIFT STATUS" styleClass="micro"/><Label fx:id="shiftStatus" text="ACTIVE" styleClass="status-ok"/></VBox>
+    <VBox spacing="4" GridPane.rowIndex="1" GridPane.columnIndex="1"><Label text="VEHICLES" styleClass="micro"/><Label fx:id="vehicleCount" text="—" styleClass="summary-value"/></VBox>
+    <VBox spacing="4" GridPane.rowIndex="2" GridPane.columnIndex="0"><Label text="TOTAL TOLL REVENUE · ALL MODES" styleClass="micro"/><Label fx:id="revenue" text="—" styleClass="fee-value"/></VBox>
+    <VBox spacing="4" GridPane.rowIndex="2" GridPane.columnIndex="1"><Label text="EXPECTED PHYSICAL CASH · CASH ONLY" styleClass="micro"/><Label fx:id="expectedCash" text="—" styleClass="fee-value"/></VBox>
+   </GridPane>
+   <Separator/><Label text="Revenue by payment mode" styleClass="section-title"/><VBox fx:id="paymentBreakdown" spacing="6"/>
+  </VBox>
+  <VBox spacing="12" styleClass="content-card"><Label text="Physical cash reconciliation" styleClass="section-title"/><Label text="Count the cash physically held. Expected cash is calculated from CASH transactions; other payment modes are included in total revenue only." wrapText="true" styleClass="subheading"/><Label text="Physical cash counted" styleClass="field-label"/><TextField fx:id="physicalCash" promptText="0.00"/><HBox alignment="CENTER_LEFT" spacing="12"><Button fx:id="closeButton" text="Review and end shift" onAction="#closeShift" styleClass="primary-button"/><ProgressIndicator fx:id="progress" prefWidth="22" prefHeight="22"/><Label fx:id="message" wrapText="true" styleClass="status-message"/></HBox></VBox>
+ </VBox></content>
+</ScrollPane>

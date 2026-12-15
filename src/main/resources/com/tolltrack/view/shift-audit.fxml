@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox spacing="15" xmlns:fx="http://javafx.com/fxml/1" styleClass="workflow-page">
+ <VBox spacing="5"><Label text="Shift audit" styleClass="page-title"/><Label text="Review completed operator collections. Select a row to inspect its transaction and cash calculations." styleClass="subheading"/></VBox>
+ <VBox spacing="10" styleClass="content-card">
+  <GridPane hgap="12" vgap="8"><columnConstraints><ColumnConstraints percentWidth="25"/><ColumnConstraints percentWidth="25"/><ColumnConstraints percentWidth="25"/><ColumnConstraints percentWidth="25"/></columnConstraints>
+   <VBox spacing="5" GridPane.columnIndex="0"><Label text="Start date" styleClass="field-label"/><DatePicker fx:id="startDate" maxWidth="Infinity"/></VBox>
+   <VBox spacing="5" GridPane.columnIndex="1"><Label text="End date" styleClass="field-label"/><DatePicker fx:id="endDate" maxWidth="Infinity"/></VBox>
+   <VBox spacing="5" GridPane.columnIndex="2"><Label text="Operator" styleClass="field-label"/><ComboBox fx:id="operator" maxWidth="Infinity"/></VBox>
+   <VBox spacing="5" GridPane.columnIndex="3"><Label text="Reconciliation status" styleClass="field-label"/><ComboBox fx:id="status" maxWidth="Infinity"/></VBox>
+  </GridPane>
+  <HBox alignment="CENTER_LEFT" spacing="10"><Button fx:id="searchButton" text="Apply filters" onAction="#search" styleClass="primary-button"/><Button text="Clear" onAction="#clearFilters" styleClass="secondary-button"/><ProgressIndicator fx:id="progress" prefWidth="22" prefHeight="22"/><Label fx:id="message" wrapText="true" styleClass="subheading"/></HBox>
+ </VBox>
+ <TableView fx:id="table" VBox.vgrow="ALWAYS"><columns>
+  <TableColumn text="Date" prefWidth="102"/><TableColumn text="Operator" prefWidth="130"/><TableColumn text="Start" prefWidth="72"/><TableColumn text="End" prefWidth="72"/><TableColumn text="Vehicles" prefWidth="72"/><TableColumn text="Expected cash" prefWidth="105"/><TableColumn text="Revenue" prefWidth="105"/><TableColumn text="Physical cash" prefWidth="105"/><TableColumn text="Discrepancy" prefWidth="105"/><TableColumn text="Status" prefWidth="142"/>
+ </columns><placeholder><Label text="No historical shift summaries match the selected filters." styleClass="subheading"/></placeholder></TableView>
+</VBox>
