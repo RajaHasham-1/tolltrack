@@ -1,0 +1,2 @@
+user_id,username,password_hash,full_name,role,active
+1,admin,pbkdf2-sha256$210000$vLz8oKQA7fy0Jobcg3cJaQ==$zXolAasoXKPFq7v0nZHYTz1TGDFtXq/A7nAmWCV5wy8=,TollTrack Administrator,ADMIN,true

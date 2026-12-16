@@ -1,0 +1,2 @@
+audit_id,actor_id,action,target_entity,details,occurred_at
+1,1,SYSTEM_BOOTSTRAP,users,Default admin account created on first run.,2026-12-15T17:34:30.652494300
